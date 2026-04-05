@@ -1,0 +1,12 @@
+# Python
+backend/venv/
+backend/__pycache__/
+*.pyc
+
+# React / Node
+frontend/node_modules/
+frontend/build/
+.DS_Store
+
+# Environment / Secret files
+.env
